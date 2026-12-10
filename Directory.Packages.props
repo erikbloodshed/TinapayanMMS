@@ -84,7 +84,7 @@
     <PackageVersion Include="Microsoft.Testing.Extensions.HotReload" Version="2.5.3" />
     <PackageVersion Include="Respawn" Version="7.0.0" />
     <!-- TUnit.Engine runs the tests, TUnit.Core has their attributes. Move both together. -->
-    <PackageVersion Include="TUnit.Core" Version="1.90.6" />
-    <PackageVersion Include="TUnit.Engine" Version="1.90.6" />
+    <PackageVersion Include="TUnit.Core" Version="1.91.0" />
+    <PackageVersion Include="TUnit.Engine" Version="1.91.0" />
   </ItemGroup>
 </Project>
