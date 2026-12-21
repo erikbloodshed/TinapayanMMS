@@ -11,7 +11,7 @@
     <!-- MAUI's packages (Controls, BlazorWebView), on TinapayanRMS's release so the shop's apps move together. -->
     <MauiPackagesVersion>11.0.20</MauiPackagesVersion>
     <!-- Every Syncfusion package must be on the same version: upgrade them together, and TinapayanRMS's with them. -->
-    <SyncfusionVersion>35.2.17</SyncfusionVersion>
+    <SyncfusionVersion>36.1.28</SyncfusionVersion>
   </PropertyGroup>
   <ItemGroup Label="Application">
     <PackageVersion Include="Dapper" Version="2.1.100" />
