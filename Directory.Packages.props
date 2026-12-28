@@ -70,7 +70,7 @@
   <ItemGroup Label="Testing">
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
     <!-- Renders the app's Blazor components in a test, without a web view (TinapayanMMS.Components.Tests). -->
-    <PackageVersion Include="bunit" Version="2.15.2" />
+    <PackageVersion Include="bunit" Version="2.16.3" />
     <!-- Property-based tests: random sequences of edits, loads and undos against a draft (docs/adr/0014-testing-strategy.md). -->
     <PackageVersion Include="CsCheck" Version="5.0.2" />
     <!-- MMS Server in memory, for the contract tests of every use case over the wire (TinapayanMMS.Server.Tests). -->
@@ -84,7 +84,7 @@
     <PackageVersion Include="Microsoft.Testing.Extensions.HotReload" Version="2.5.3" />
     <PackageVersion Include="Respawn" Version="7.0.0" />
     <!-- TUnit.Engine runs the tests, TUnit.Core has their attributes. Move both together. -->
-    <PackageVersion Include="TUnit.Core" Version="1.90.6" />
-    <PackageVersion Include="TUnit.Engine" Version="1.90.6" />
+    <PackageVersion Include="TUnit.Core" Version="1.95.10" />
+    <PackageVersion Include="TUnit.Engine" Version="1.95.10" />
   </ItemGroup>
 </Project>
